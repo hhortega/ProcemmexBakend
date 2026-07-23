@@ -1,0 +1,33 @@
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\src\Procemmex.Application\bin\Debug\net8.0\Procemmex.Application.deps.json
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\src\Procemmex.Application\bin\Debug\net8.0\Procemmex.Application.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\src\Procemmex.Application\bin\Debug\net8.0\Procemmex.Application.pdb
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\src\Procemmex.Application\bin\Debug\net8.0\Procemmex.Domain.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\src\Procemmex.Application\bin\Debug\net8.0\Procemmex.Domain.pdb
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\src\Procemmex.Application\obj\Debug\net8.0\Procemmex.Application.csproj.AssemblyReference.cache
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\src\Procemmex.Application\obj\Debug\net8.0\Procemmex.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\src\Procemmex.Application\obj\Debug\net8.0\Procemmex.Application.AssemblyInfoInputs.cache
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\src\Procemmex.Application\obj\Debug\net8.0\Procemmex.Application.AssemblyInfo.cs
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\src\Procemmex.Application\obj\Debug\net8.0\Procemmex.Application.csproj.CoreCompileInputs.cache
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\src\Procemmex.Application\obj\Debug\net8.0\Procemme.9A51FC43.Up2Date
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\src\Procemmex.Application\obj\Debug\net8.0\Procemmex.Application.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\src\Procemmex.Application\obj\Debug\net8.0\refint\Procemmex.Application.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\src\Procemmex.Application\obj\Debug\net8.0\Procemmex.Application.pdb
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\src\Procemmex.Application\obj\Debug\net8.0\ref\Procemmex.Application.dll
+D:\Proyectos\Procemmex\src\Procemmex.Application\bin\Debug\net8.0\Procemmex.Application.deps.json
+D:\Proyectos\Procemmex\src\Procemmex.Application\bin\Debug\net8.0\Procemmex.Application.dll
+D:\Proyectos\Procemmex\src\Procemmex.Application\bin\Debug\net8.0\Procemmex.Application.pdb
+D:\Proyectos\Procemmex\src\Procemmex.Application\bin\Debug\net8.0\Procemmex.Domain.dll
+D:\Proyectos\Procemmex\src\Procemmex.Application\bin\Debug\net8.0\Procemmex.Domain.pdb
+D:\Proyectos\Procemmex\src\Procemmex.Application\obj\Debug\net8.0\Procemmex.Application.csproj.AssemblyReference.cache
+D:\Proyectos\Procemmex\src\Procemmex.Application\obj\Debug\net8.0\Procemmex.Application.GeneratedMSBuildEditorConfig.editorconfig
+D:\Proyectos\Procemmex\src\Procemmex.Application\obj\Debug\net8.0\Procemmex.Application.AssemblyInfoInputs.cache
+D:\Proyectos\Procemmex\src\Procemmex.Application\obj\Debug\net8.0\Procemmex.Application.AssemblyInfo.cs
+D:\Proyectos\Procemmex\src\Procemmex.Application\obj\Debug\net8.0\Procemmex.Application.csproj.CoreCompileInputs.cache
+D:\Proyectos\Procemmex\src\Procemmex.Application\obj\Debug\net8.0\Procemme.9A51FC43.Up2Date
+D:\Proyectos\Procemmex\src\Procemmex.Application\obj\Debug\net8.0\Procemmex.Application.dll
+D:\Proyectos\Procemmex\src\Procemmex.Application\obj\Debug\net8.0\refint\Procemmex.Application.dll
+D:\Proyectos\Procemmex\src\Procemmex.Application\obj\Debug\net8.0\Procemmex.Application.pdb
+D:\Proyectos\Procemmex\src\Procemmex.Application\obj\Debug\net8.0\ref\Procemmex.Application.dll
+C:\Users\INFOPORTAL\AppData\Local\Temp\Procemmex-Swagger-Validation\Procemmex.Application.deps.json
+C:\Users\INFOPORTAL\AppData\Local\Temp\Procemmex-Swagger-Validation\Procemmex.Application.dll
+C:\Users\INFOPORTAL\AppData\Local\Temp\Procemmex-Swagger-Validation\Procemmex.Application.pdb

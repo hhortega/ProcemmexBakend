@@ -1,0 +1,220 @@
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\src\Procemmex.Worker\bin\Debug\net8.0\appsettings.json
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\src\Procemmex.Worker\bin\Debug\net8.0\Procemmex.Worker.exe
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\src\Procemmex.Worker\bin\Debug\net8.0\Procemmex.Worker.deps.json
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\src\Procemmex.Worker\bin\Debug\net8.0\Procemmex.Worker.runtimeconfig.json
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\src\Procemmex.Worker\bin\Debug\net8.0\Procemmex.Worker.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\src\Procemmex.Worker\bin\Debug\net8.0\Procemmex.Worker.pdb
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\src\Procemmex.Worker\bin\Debug\net8.0\Azure.Core.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\src\Procemmex.Worker\bin\Debug\net8.0\Azure.Identity.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\src\Procemmex.Worker\bin\Debug\net8.0\ClosedXML.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\src\Procemmex.Worker\bin\Debug\net8.0\ClosedXML.Parser.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\src\Procemmex.Worker\bin\Debug\net8.0\CsvHelper.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\src\Procemmex.Worker\bin\Debug\net8.0\DocumentFormat.OpenXml.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\src\Procemmex.Worker\bin\Debug\net8.0\DocumentFormat.OpenXml.Framework.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\src\Procemmex.Worker\bin\Debug\net8.0\ExcelNumberFormat.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\src\Procemmex.Worker\bin\Debug\net8.0\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\src\Procemmex.Worker\bin\Debug\net8.0\Microsoft.Data.SqlClient.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\src\Procemmex.Worker\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\src\Procemmex.Worker\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\src\Procemmex.Worker\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Relational.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\src\Procemmex.Worker\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\src\Procemmex.Worker\bin\Debug\net8.0\Microsoft.Extensions.Caching.Abstractions.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\src\Procemmex.Worker\bin\Debug\net8.0\Microsoft.Extensions.Caching.Memory.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\src\Procemmex.Worker\bin\Debug\net8.0\Microsoft.Extensions.Configuration.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\src\Procemmex.Worker\bin\Debug\net8.0\Microsoft.Extensions.Configuration.Abstractions.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\src\Procemmex.Worker\bin\Debug\net8.0\Microsoft.Extensions.Configuration.Binder.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\src\Procemmex.Worker\bin\Debug\net8.0\Microsoft.Extensions.Configuration.CommandLine.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\src\Procemmex.Worker\bin\Debug\net8.0\Microsoft.Extensions.Configuration.EnvironmentVariables.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\src\Procemmex.Worker\bin\Debug\net8.0\Microsoft.Extensions.Configuration.FileExtensions.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\src\Procemmex.Worker\bin\Debug\net8.0\Microsoft.Extensions.Configuration.Json.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\src\Procemmex.Worker\bin\Debug\net8.0\Microsoft.Extensions.Configuration.UserSecrets.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\src\Procemmex.Worker\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\src\Procemmex.Worker\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\src\Procemmex.Worker\bin\Debug\net8.0\Microsoft.Extensions.Diagnostics.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\src\Procemmex.Worker\bin\Debug\net8.0\Microsoft.Extensions.Diagnostics.Abstractions.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\src\Procemmex.Worker\bin\Debug\net8.0\Microsoft.Extensions.FileProviders.Abstractions.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\src\Procemmex.Worker\bin\Debug\net8.0\Microsoft.Extensions.FileProviders.Physical.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\src\Procemmex.Worker\bin\Debug\net8.0\Microsoft.Extensions.FileSystemGlobbing.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\src\Procemmex.Worker\bin\Debug\net8.0\Microsoft.Extensions.Hosting.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\src\Procemmex.Worker\bin\Debug\net8.0\Microsoft.Extensions.Hosting.Abstractions.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\src\Procemmex.Worker\bin\Debug\net8.0\Microsoft.Extensions.Http.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\src\Procemmex.Worker\bin\Debug\net8.0\Microsoft.Extensions.Logging.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\src\Procemmex.Worker\bin\Debug\net8.0\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\src\Procemmex.Worker\bin\Debug\net8.0\Microsoft.Extensions.Logging.Configuration.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\src\Procemmex.Worker\bin\Debug\net8.0\Microsoft.Extensions.Logging.Console.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\src\Procemmex.Worker\bin\Debug\net8.0\Microsoft.Extensions.Logging.Debug.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\src\Procemmex.Worker\bin\Debug\net8.0\Microsoft.Extensions.Logging.EventLog.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\src\Procemmex.Worker\bin\Debug\net8.0\Microsoft.Extensions.Logging.EventSource.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\src\Procemmex.Worker\bin\Debug\net8.0\Microsoft.Extensions.Options.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\src\Procemmex.Worker\bin\Debug\net8.0\Microsoft.Extensions.Options.ConfigurationExtensions.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\src\Procemmex.Worker\bin\Debug\net8.0\Microsoft.Extensions.Primitives.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\src\Procemmex.Worker\bin\Debug\net8.0\Microsoft.Identity.Client.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\src\Procemmex.Worker\bin\Debug\net8.0\Microsoft.Identity.Client.Extensions.Msal.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\src\Procemmex.Worker\bin\Debug\net8.0\Microsoft.IdentityModel.Abstractions.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\src\Procemmex.Worker\bin\Debug\net8.0\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\src\Procemmex.Worker\bin\Debug\net8.0\Microsoft.IdentityModel.Logging.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\src\Procemmex.Worker\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\src\Procemmex.Worker\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\src\Procemmex.Worker\bin\Debug\net8.0\Microsoft.IdentityModel.Tokens.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\src\Procemmex.Worker\bin\Debug\net8.0\Microsoft.SqlServer.Server.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\src\Procemmex.Worker\bin\Debug\net8.0\Microsoft.Win32.SystemEvents.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\src\Procemmex.Worker\bin\Debug\net8.0\Newtonsoft.Json.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\src\Procemmex.Worker\bin\Debug\net8.0\Opc.Ua.Client.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\src\Procemmex.Worker\bin\Debug\net8.0\Opc.Ua.Configuration.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\src\Procemmex.Worker\bin\Debug\net8.0\Opc.Ua.Core.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\src\Procemmex.Worker\bin\Debug\net8.0\Opc.Ua.Security.Certificates.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\src\Procemmex.Worker\bin\Debug\net8.0\RBush.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\src\Procemmex.Worker\bin\Debug\net8.0\SixLabors.Fonts.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\src\Procemmex.Worker\bin\Debug\net8.0\System.ClientModel.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\src\Procemmex.Worker\bin\Debug\net8.0\System.Configuration.ConfigurationManager.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\src\Procemmex.Worker\bin\Debug\net8.0\System.Diagnostics.DiagnosticSource.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\src\Procemmex.Worker\bin\Debug\net8.0\System.Diagnostics.EventLog.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\src\Procemmex.Worker\bin\Debug\net8.0\System.Drawing.Common.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\src\Procemmex.Worker\bin\Debug\net8.0\System.IdentityModel.Tokens.Jwt.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\src\Procemmex.Worker\bin\Debug\net8.0\System.IO.Packaging.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\src\Procemmex.Worker\bin\Debug\net8.0\System.Memory.Data.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\src\Procemmex.Worker\bin\Debug\net8.0\System.Runtime.Caching.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\src\Procemmex.Worker\bin\Debug\net8.0\System.Security.Cryptography.ProtectedData.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\src\Procemmex.Worker\bin\Debug\net8.0\System.Security.Permissions.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\src\Procemmex.Worker\bin\Debug\net8.0\System.Windows.Extensions.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\src\Procemmex.Worker\bin\Debug\net8.0\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\src\Procemmex.Worker\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\src\Procemmex.Worker\bin\Debug\net8.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\src\Procemmex.Worker\bin\Debug\net8.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\src\Procemmex.Worker\bin\Debug\net8.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\src\Procemmex.Worker\bin\Debug\net8.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\src\Procemmex.Worker\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Win32.SystemEvents.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\src\Procemmex.Worker\bin\Debug\net8.0\runtimes\win\lib\net8.0\System.Diagnostics.EventLog.Messages.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\src\Procemmex.Worker\bin\Debug\net8.0\runtimes\win\lib\net8.0\System.Diagnostics.EventLog.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\src\Procemmex.Worker\bin\Debug\net8.0\runtimes\unix\lib\net6.0\System.Drawing.Common.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\src\Procemmex.Worker\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Drawing.Common.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\src\Procemmex.Worker\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\src\Procemmex.Worker\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Security.Cryptography.ProtectedData.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\src\Procemmex.Worker\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Windows.Extensions.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\src\Procemmex.Worker\bin\Debug\net8.0\Procemmex.Application.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\src\Procemmex.Worker\bin\Debug\net8.0\Procemmex.Domain.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\src\Procemmex.Worker\bin\Debug\net8.0\Procemmex.Infrastructure.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\src\Procemmex.Worker\bin\Debug\net8.0\Procemmex.Application.pdb
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\src\Procemmex.Worker\bin\Debug\net8.0\Procemmex.Infrastructure.pdb
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\src\Procemmex.Worker\bin\Debug\net8.0\Procemmex.Domain.pdb
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\src\Procemmex.Worker\obj\Debug\net8.0\Procemmex.Worker.csproj.AssemblyReference.cache
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\src\Procemmex.Worker\obj\Debug\net8.0\Procemmex.Worker.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\src\Procemmex.Worker\obj\Debug\net8.0\Procemmex.Worker.AssemblyInfoInputs.cache
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\src\Procemmex.Worker\obj\Debug\net8.0\Procemmex.Worker.AssemblyInfo.cs
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\src\Procemmex.Worker\obj\Debug\net8.0\Procemmex.Worker.csproj.CoreCompileInputs.cache
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\src\Procemmex.Worker\obj\Debug\net8.0\Procemme.CC2D0FF3.Up2Date
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\src\Procemmex.Worker\obj\Debug\net8.0\Procemmex.Worker.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\src\Procemmex.Worker\obj\Debug\net8.0\refint\Procemmex.Worker.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\src\Procemmex.Worker\obj\Debug\net8.0\Procemmex.Worker.pdb
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\src\Procemmex.Worker\obj\Debug\net8.0\Procemmex.Worker.genruntimeconfig.cache
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\src\Procemmex.Worker\obj\Debug\net8.0\ref\Procemmex.Worker.dll
+D:\Proyectos\Procemmex\src\Procemmex.Worker\bin\Debug\net8.0\appsettings.json
+D:\Proyectos\Procemmex\src\Procemmex.Worker\bin\Debug\net8.0\Procemmex.Worker.exe
+D:\Proyectos\Procemmex\src\Procemmex.Worker\bin\Debug\net8.0\Procemmex.Worker.deps.json
+D:\Proyectos\Procemmex\src\Procemmex.Worker\bin\Debug\net8.0\Procemmex.Worker.runtimeconfig.json
+D:\Proyectos\Procemmex\src\Procemmex.Worker\bin\Debug\net8.0\Procemmex.Worker.dll
+D:\Proyectos\Procemmex\src\Procemmex.Worker\bin\Debug\net8.0\Procemmex.Worker.pdb
+D:\Proyectos\Procemmex\src\Procemmex.Worker\bin\Debug\net8.0\Azure.Core.dll
+D:\Proyectos\Procemmex\src\Procemmex.Worker\bin\Debug\net8.0\Azure.Identity.dll
+D:\Proyectos\Procemmex\src\Procemmex.Worker\bin\Debug\net8.0\ClosedXML.dll
+D:\Proyectos\Procemmex\src\Procemmex.Worker\bin\Debug\net8.0\ClosedXML.Parser.dll
+D:\Proyectos\Procemmex\src\Procemmex.Worker\bin\Debug\net8.0\CsvHelper.dll
+D:\Proyectos\Procemmex\src\Procemmex.Worker\bin\Debug\net8.0\DocumentFormat.OpenXml.dll
+D:\Proyectos\Procemmex\src\Procemmex.Worker\bin\Debug\net8.0\DocumentFormat.OpenXml.Framework.dll
+D:\Proyectos\Procemmex\src\Procemmex.Worker\bin\Debug\net8.0\ExcelNumberFormat.dll
+D:\Proyectos\Procemmex\src\Procemmex.Worker\bin\Debug\net8.0\Microsoft.Bcl.AsyncInterfaces.dll
+D:\Proyectos\Procemmex\src\Procemmex.Worker\bin\Debug\net8.0\Microsoft.Data.SqlClient.dll
+D:\Proyectos\Procemmex\src\Procemmex.Worker\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.dll
+D:\Proyectos\Procemmex\src\Procemmex.Worker\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+D:\Proyectos\Procemmex\src\Procemmex.Worker\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Relational.dll
+D:\Proyectos\Procemmex\src\Procemmex.Worker\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+D:\Proyectos\Procemmex\src\Procemmex.Worker\bin\Debug\net8.0\Microsoft.Extensions.Caching.Abstractions.dll
+D:\Proyectos\Procemmex\src\Procemmex.Worker\bin\Debug\net8.0\Microsoft.Extensions.Caching.Memory.dll
+D:\Proyectos\Procemmex\src\Procemmex.Worker\bin\Debug\net8.0\Microsoft.Extensions.Configuration.dll
+D:\Proyectos\Procemmex\src\Procemmex.Worker\bin\Debug\net8.0\Microsoft.Extensions.Configuration.Abstractions.dll
+D:\Proyectos\Procemmex\src\Procemmex.Worker\bin\Debug\net8.0\Microsoft.Extensions.Configuration.Binder.dll
+D:\Proyectos\Procemmex\src\Procemmex.Worker\bin\Debug\net8.0\Microsoft.Extensions.Configuration.CommandLine.dll
+D:\Proyectos\Procemmex\src\Procemmex.Worker\bin\Debug\net8.0\Microsoft.Extensions.Configuration.EnvironmentVariables.dll
+D:\Proyectos\Procemmex\src\Procemmex.Worker\bin\Debug\net8.0\Microsoft.Extensions.Configuration.FileExtensions.dll
+D:\Proyectos\Procemmex\src\Procemmex.Worker\bin\Debug\net8.0\Microsoft.Extensions.Configuration.Json.dll
+D:\Proyectos\Procemmex\src\Procemmex.Worker\bin\Debug\net8.0\Microsoft.Extensions.Configuration.UserSecrets.dll
+D:\Proyectos\Procemmex\src\Procemmex.Worker\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.dll
+D:\Proyectos\Procemmex\src\Procemmex.Worker\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+D:\Proyectos\Procemmex\src\Procemmex.Worker\bin\Debug\net8.0\Microsoft.Extensions.Diagnostics.dll
+D:\Proyectos\Procemmex\src\Procemmex.Worker\bin\Debug\net8.0\Microsoft.Extensions.Diagnostics.Abstractions.dll
+D:\Proyectos\Procemmex\src\Procemmex.Worker\bin\Debug\net8.0\Microsoft.Extensions.FileProviders.Abstractions.dll
+D:\Proyectos\Procemmex\src\Procemmex.Worker\bin\Debug\net8.0\Microsoft.Extensions.FileProviders.Physical.dll
+D:\Proyectos\Procemmex\src\Procemmex.Worker\bin\Debug\net8.0\Microsoft.Extensions.FileSystemGlobbing.dll
+D:\Proyectos\Procemmex\src\Procemmex.Worker\bin\Debug\net8.0\Microsoft.Extensions.Hosting.dll
+D:\Proyectos\Procemmex\src\Procemmex.Worker\bin\Debug\net8.0\Microsoft.Extensions.Hosting.Abstractions.dll
+D:\Proyectos\Procemmex\src\Procemmex.Worker\bin\Debug\net8.0\Microsoft.Extensions.Http.dll
+D:\Proyectos\Procemmex\src\Procemmex.Worker\bin\Debug\net8.0\Microsoft.Extensions.Logging.dll
+D:\Proyectos\Procemmex\src\Procemmex.Worker\bin\Debug\net8.0\Microsoft.Extensions.Logging.Abstractions.dll
+D:\Proyectos\Procemmex\src\Procemmex.Worker\bin\Debug\net8.0\Microsoft.Extensions.Logging.Configuration.dll
+D:\Proyectos\Procemmex\src\Procemmex.Worker\bin\Debug\net8.0\Microsoft.Extensions.Logging.Console.dll
+D:\Proyectos\Procemmex\src\Procemmex.Worker\bin\Debug\net8.0\Microsoft.Extensions.Logging.Debug.dll
+D:\Proyectos\Procemmex\src\Procemmex.Worker\bin\Debug\net8.0\Microsoft.Extensions.Logging.EventLog.dll
+D:\Proyectos\Procemmex\src\Procemmex.Worker\bin\Debug\net8.0\Microsoft.Extensions.Logging.EventSource.dll
+D:\Proyectos\Procemmex\src\Procemmex.Worker\bin\Debug\net8.0\Microsoft.Extensions.Options.dll
+D:\Proyectos\Procemmex\src\Procemmex.Worker\bin\Debug\net8.0\Microsoft.Extensions.Options.ConfigurationExtensions.dll
+D:\Proyectos\Procemmex\src\Procemmex.Worker\bin\Debug\net8.0\Microsoft.Extensions.Primitives.dll
+D:\Proyectos\Procemmex\src\Procemmex.Worker\bin\Debug\net8.0\Microsoft.Identity.Client.dll
+D:\Proyectos\Procemmex\src\Procemmex.Worker\bin\Debug\net8.0\Microsoft.Identity.Client.Extensions.Msal.dll
+D:\Proyectos\Procemmex\src\Procemmex.Worker\bin\Debug\net8.0\Microsoft.IdentityModel.Abstractions.dll
+D:\Proyectos\Procemmex\src\Procemmex.Worker\bin\Debug\net8.0\Microsoft.IdentityModel.JsonWebTokens.dll
+D:\Proyectos\Procemmex\src\Procemmex.Worker\bin\Debug\net8.0\Microsoft.IdentityModel.Logging.dll
+D:\Proyectos\Procemmex\src\Procemmex.Worker\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.dll
+D:\Proyectos\Procemmex\src\Procemmex.Worker\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+D:\Proyectos\Procemmex\src\Procemmex.Worker\bin\Debug\net8.0\Microsoft.IdentityModel.Tokens.dll
+D:\Proyectos\Procemmex\src\Procemmex.Worker\bin\Debug\net8.0\Microsoft.SqlServer.Server.dll
+D:\Proyectos\Procemmex\src\Procemmex.Worker\bin\Debug\net8.0\Microsoft.Win32.SystemEvents.dll
+D:\Proyectos\Procemmex\src\Procemmex.Worker\bin\Debug\net8.0\Newtonsoft.Json.dll
+D:\Proyectos\Procemmex\src\Procemmex.Worker\bin\Debug\net8.0\Opc.Ua.Client.dll
+D:\Proyectos\Procemmex\src\Procemmex.Worker\bin\Debug\net8.0\Opc.Ua.Configuration.dll
+D:\Proyectos\Procemmex\src\Procemmex.Worker\bin\Debug\net8.0\Opc.Ua.Core.dll
+D:\Proyectos\Procemmex\src\Procemmex.Worker\bin\Debug\net8.0\Opc.Ua.Security.Certificates.dll
+D:\Proyectos\Procemmex\src\Procemmex.Worker\bin\Debug\net8.0\RBush.dll
+D:\Proyectos\Procemmex\src\Procemmex.Worker\bin\Debug\net8.0\SixLabors.Fonts.dll
+D:\Proyectos\Procemmex\src\Procemmex.Worker\bin\Debug\net8.0\System.ClientModel.dll
+D:\Proyectos\Procemmex\src\Procemmex.Worker\bin\Debug\net8.0\System.Configuration.ConfigurationManager.dll
+D:\Proyectos\Procemmex\src\Procemmex.Worker\bin\Debug\net8.0\System.Diagnostics.DiagnosticSource.dll
+D:\Proyectos\Procemmex\src\Procemmex.Worker\bin\Debug\net8.0\System.Diagnostics.EventLog.dll
+D:\Proyectos\Procemmex\src\Procemmex.Worker\bin\Debug\net8.0\System.Drawing.Common.dll
+D:\Proyectos\Procemmex\src\Procemmex.Worker\bin\Debug\net8.0\System.IdentityModel.Tokens.Jwt.dll
+D:\Proyectos\Procemmex\src\Procemmex.Worker\bin\Debug\net8.0\System.IO.Packaging.dll
+D:\Proyectos\Procemmex\src\Procemmex.Worker\bin\Debug\net8.0\System.Memory.Data.dll
+D:\Proyectos\Procemmex\src\Procemmex.Worker\bin\Debug\net8.0\System.Runtime.Caching.dll
+D:\Proyectos\Procemmex\src\Procemmex.Worker\bin\Debug\net8.0\System.Security.Cryptography.ProtectedData.dll
+D:\Proyectos\Procemmex\src\Procemmex.Worker\bin\Debug\net8.0\System.Security.Permissions.dll
+D:\Proyectos\Procemmex\src\Procemmex.Worker\bin\Debug\net8.0\System.Windows.Extensions.dll
+D:\Proyectos\Procemmex\src\Procemmex.Worker\bin\Debug\net8.0\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+D:\Proyectos\Procemmex\src\Procemmex.Worker\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+D:\Proyectos\Procemmex\src\Procemmex.Worker\bin\Debug\net8.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+D:\Proyectos\Procemmex\src\Procemmex.Worker\bin\Debug\net8.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\Proyectos\Procemmex\src\Procemmex.Worker\bin\Debug\net8.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\Proyectos\Procemmex\src\Procemmex.Worker\bin\Debug\net8.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+D:\Proyectos\Procemmex\src\Procemmex.Worker\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Win32.SystemEvents.dll
+D:\Proyectos\Procemmex\src\Procemmex.Worker\bin\Debug\net8.0\runtimes\win\lib\net8.0\System.Diagnostics.EventLog.Messages.dll
+D:\Proyectos\Procemmex\src\Procemmex.Worker\bin\Debug\net8.0\runtimes\win\lib\net8.0\System.Diagnostics.EventLog.dll
+D:\Proyectos\Procemmex\src\Procemmex.Worker\bin\Debug\net8.0\runtimes\unix\lib\net6.0\System.Drawing.Common.dll
+D:\Proyectos\Procemmex\src\Procemmex.Worker\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Drawing.Common.dll
+D:\Proyectos\Procemmex\src\Procemmex.Worker\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+D:\Proyectos\Procemmex\src\Procemmex.Worker\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Security.Cryptography.ProtectedData.dll
+D:\Proyectos\Procemmex\src\Procemmex.Worker\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Windows.Extensions.dll
+D:\Proyectos\Procemmex\src\Procemmex.Worker\bin\Debug\net8.0\Procemmex.Application.dll
+D:\Proyectos\Procemmex\src\Procemmex.Worker\bin\Debug\net8.0\Procemmex.Domain.dll
+D:\Proyectos\Procemmex\src\Procemmex.Worker\bin\Debug\net8.0\Procemmex.Infrastructure.dll
+D:\Proyectos\Procemmex\src\Procemmex.Worker\bin\Debug\net8.0\Procemmex.Application.pdb
+D:\Proyectos\Procemmex\src\Procemmex.Worker\bin\Debug\net8.0\Procemmex.Infrastructure.pdb
+D:\Proyectos\Procemmex\src\Procemmex.Worker\bin\Debug\net8.0\Procemmex.Domain.pdb
+D:\Proyectos\Procemmex\src\Procemmex.Worker\obj\Debug\net8.0\Procemmex.Worker.csproj.AssemblyReference.cache
+D:\Proyectos\Procemmex\src\Procemmex.Worker\obj\Debug\net8.0\Procemmex.Worker.GeneratedMSBuildEditorConfig.editorconfig
+D:\Proyectos\Procemmex\src\Procemmex.Worker\obj\Debug\net8.0\Procemmex.Worker.AssemblyInfoInputs.cache
+D:\Proyectos\Procemmex\src\Procemmex.Worker\obj\Debug\net8.0\Procemmex.Worker.AssemblyInfo.cs
+D:\Proyectos\Procemmex\src\Procemmex.Worker\obj\Debug\net8.0\Procemmex.Worker.csproj.CoreCompileInputs.cache
+D:\Proyectos\Procemmex\src\Procemmex.Worker\obj\Debug\net8.0\Procemme.CC2D0FF3.Up2Date
+D:\Proyectos\Procemmex\src\Procemmex.Worker\obj\Debug\net8.0\Procemmex.Worker.dll
+D:\Proyectos\Procemmex\src\Procemmex.Worker\obj\Debug\net8.0\refint\Procemmex.Worker.dll
+D:\Proyectos\Procemmex\src\Procemmex.Worker\obj\Debug\net8.0\Procemmex.Worker.pdb
+D:\Proyectos\Procemmex\src\Procemmex.Worker\obj\Debug\net8.0\Procemmex.Worker.genruntimeconfig.cache
+D:\Proyectos\Procemmex\src\Procemmex.Worker\obj\Debug\net8.0\ref\Procemmex.Worker.dll

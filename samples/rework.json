@@ -1,0 +1,10 @@
+{
+  "action": "complete",
+  "quantity": 0,
+  "recoveredQuantity": 9,
+  "scrapQuantity": 1,
+  "operatorId": null,
+  "reason": "Corrección dimensional",
+  "lotId": null,
+  "pieceUnitId": null
+}

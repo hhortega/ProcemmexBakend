@@ -1,0 +1,11 @@
+D:\Proyectos\Procemmex\src\Procemmex.Domain\bin\Release\net8.0\Procemmex.Domain.deps.json
+D:\Proyectos\Procemmex\src\Procemmex.Domain\bin\Release\net8.0\Procemmex.Domain.dll
+D:\Proyectos\Procemmex\src\Procemmex.Domain\bin\Release\net8.0\Procemmex.Domain.pdb
+D:\Proyectos\Procemmex\src\Procemmex.Domain\obj\Release\net8.0\Procemmex.Domain.GeneratedMSBuildEditorConfig.editorconfig
+D:\Proyectos\Procemmex\src\Procemmex.Domain\obj\Release\net8.0\Procemmex.Domain.AssemblyInfoInputs.cache
+D:\Proyectos\Procemmex\src\Procemmex.Domain\obj\Release\net8.0\Procemmex.Domain.AssemblyInfo.cs
+D:\Proyectos\Procemmex\src\Procemmex.Domain\obj\Release\net8.0\Procemmex.Domain.csproj.CoreCompileInputs.cache
+D:\Proyectos\Procemmex\src\Procemmex.Domain\obj\Release\net8.0\Procemmex.Domain.dll
+D:\Proyectos\Procemmex\src\Procemmex.Domain\obj\Release\net8.0\refint\Procemmex.Domain.dll
+D:\Proyectos\Procemmex\src\Procemmex.Domain\obj\Release\net8.0\Procemmex.Domain.pdb
+D:\Proyectos\Procemmex\src\Procemmex.Domain\obj\Release\net8.0\ref\Procemmex.Domain.dll

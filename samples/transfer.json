@@ -1,0 +1,10 @@
+{
+  "destinationOperationId": "00000000-0000-0000-0000-000000000002",
+  "quantity": 100,
+  "transferType": "Manual",
+  "isAutomatic": false,
+  "lotId": null,
+  "pieceUnitId": null,
+  "authorizedByUserId": null,
+  "reason": "Transferencia manual de lote parcial"
+}

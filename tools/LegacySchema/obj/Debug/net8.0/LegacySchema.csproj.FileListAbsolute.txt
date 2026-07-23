@@ -1,0 +1,14 @@
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tools\LegacySchema\bin\Debug\net8.0\LegacySchema.deps.json
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tools\LegacySchema\bin\Debug\net8.0\LegacySchema.runtimeconfig.json
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tools\LegacySchema\bin\Debug\net8.0\LegacySchema.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tools\LegacySchema\bin\Debug\net8.0\LegacySchema.pdb
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tools\LegacySchema\obj\Debug\net8.0\LegacySchema.csproj.AssemblyReference.cache
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tools\LegacySchema\obj\Debug\net8.0\LegacySchema.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tools\LegacySchema\obj\Debug\net8.0\LegacySchema.AssemblyInfoInputs.cache
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tools\LegacySchema\obj\Debug\net8.0\LegacySchema.AssemblyInfo.cs
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tools\LegacySchema\obj\Debug\net8.0\LegacySchema.csproj.CoreCompileInputs.cache
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tools\LegacySchema\obj\Debug\net8.0\LegacySchema.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tools\LegacySchema\obj\Debug\net8.0\refint\LegacySchema.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tools\LegacySchema\obj\Debug\net8.0\LegacySchema.pdb
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tools\LegacySchema\obj\Debug\net8.0\LegacySchema.genruntimeconfig.cache
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tools\LegacySchema\obj\Debug\net8.0\ref\LegacySchema.dll

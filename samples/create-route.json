@@ -1,0 +1,12 @@
+{
+  "partNumber": "PZA-001",
+  "name": "Ruta flexible PZA-001",
+  "version": 1,
+  "steps": [
+    { "sequence": 10, "stationId": "11000000-0000-0000-0000-000000000001", "isRequired": true, "allowsSkip": false, "allowsRework": true, "standardCycleTimeSeconds": 12, "transferBatchSize": 100, "isFinalOperation": false },
+    { "sequence": 20, "stationId": "11000000-0000-0000-0000-000000000002", "isRequired": true, "allowsSkip": false, "allowsRework": true, "standardCycleTimeSeconds": 18, "transferBatchSize": 50, "isFinalOperation": true }
+  ],
+  "transitions": [
+    { "fromSequence": 10, "toSequence": 20, "isAutomatic": true, "requiresAuthorization": false, "priority": 0 }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "destinationOperationId": "00000000-0000-0000-0000-000000000003",
+  "skippedStationId": "11000000-0000-0000-0000-000000000003",
+  "quantity": 100,
+  "stationSkipReasonId": "51000000-0000-0000-0000-000000000001",
+  "comments": "Liberación de ingeniería",
+  "authorizedByUserId": "00000000-0000-0000-0000-000000000010"
+}

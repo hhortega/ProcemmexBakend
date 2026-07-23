@@ -1,0 +1,15 @@
+D:\Proyectos\Procemmex\src\Procemmex.Application\bin\Release\net8.0\Procemmex.Application.deps.json
+D:\Proyectos\Procemmex\src\Procemmex.Application\bin\Release\net8.0\Procemmex.Application.dll
+D:\Proyectos\Procemmex\src\Procemmex.Application\bin\Release\net8.0\Procemmex.Application.pdb
+D:\Proyectos\Procemmex\src\Procemmex.Application\bin\Release\net8.0\Procemmex.Domain.dll
+D:\Proyectos\Procemmex\src\Procemmex.Application\bin\Release\net8.0\Procemmex.Domain.pdb
+D:\Proyectos\Procemmex\src\Procemmex.Application\obj\Release\net8.0\Procemmex.Application.csproj.AssemblyReference.cache
+D:\Proyectos\Procemmex\src\Procemmex.Application\obj\Release\net8.0\Procemmex.Application.GeneratedMSBuildEditorConfig.editorconfig
+D:\Proyectos\Procemmex\src\Procemmex.Application\obj\Release\net8.0\Procemmex.Application.AssemblyInfoInputs.cache
+D:\Proyectos\Procemmex\src\Procemmex.Application\obj\Release\net8.0\Procemmex.Application.AssemblyInfo.cs
+D:\Proyectos\Procemmex\src\Procemmex.Application\obj\Release\net8.0\Procemmex.Application.csproj.CoreCompileInputs.cache
+D:\Proyectos\Procemmex\src\Procemmex.Application\obj\Release\net8.0\Procemme.9A51FC43.Up2Date
+D:\Proyectos\Procemmex\src\Procemmex.Application\obj\Release\net8.0\Procemmex.Application.dll
+D:\Proyectos\Procemmex\src\Procemmex.Application\obj\Release\net8.0\refint\Procemmex.Application.dll
+D:\Proyectos\Procemmex\src\Procemmex.Application\obj\Release\net8.0\Procemmex.Application.pdb
+D:\Proyectos\Procemmex\src\Procemmex.Application\obj\Release\net8.0\ref\Procemmex.Application.dll

@@ -1,0 +1,992 @@
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\.msCoverageSourceRootsMapping_Procemmex.Tests
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\obj\Debug\net8.0\Procemmex.Tests.csproj.AssemblyReference.cache
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\obj\Debug\net8.0\MvcTestingAppManifest.json
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\obj\Debug\net8.0\Procemmex.Tests.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\obj\Debug\net8.0\Procemmex.Tests.AssemblyInfoInputs.cache
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\obj\Debug\net8.0\Procemmex.Tests.AssemblyInfo.cs
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\obj\Debug\net8.0\Procemmex.Tests.csproj.CoreCompileInputs.cache
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\testhost.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\Procemmex.Api.deps.json
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\Procemmex.Api.runtimeconfig.json
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\appsettings.Development.json
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\appsettings.json
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\Procemmex.Api.staticwebassets.endpoints.json
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\Procemmex.Api.exe
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\testhost.exe
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\MvcTestingAppManifest.json
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\xunit.runner.visualstudio.testadapter.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\xunit.runner.reporters.netcoreapp10.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\xunit.runner.utility.netcoreapp10.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\Procemmex.Tests.deps.json
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\Procemmex.Tests.runtimeconfig.json
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\Procemmex.Tests.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\Procemmex.Tests.pdb
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\Microsoft.AspNetCore.Antiforgery.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\Microsoft.AspNetCore.Authentication.Abstractions.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\Microsoft.AspNetCore.Authentication.BearerToken.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\Microsoft.AspNetCore.Authentication.Cookies.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\Microsoft.AspNetCore.Authentication.Core.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\Microsoft.AspNetCore.Authentication.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\Microsoft.AspNetCore.Authentication.OAuth.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\Microsoft.AspNetCore.Authorization.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\Microsoft.AspNetCore.Authorization.Policy.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\Microsoft.AspNetCore.Components.Authorization.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\Microsoft.AspNetCore.Components.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\Microsoft.AspNetCore.Components.Endpoints.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\Microsoft.AspNetCore.Components.Forms.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\Microsoft.AspNetCore.Components.Server.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\Microsoft.AspNetCore.Components.Web.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\Microsoft.AspNetCore.Connections.Abstractions.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\Microsoft.AspNetCore.CookiePolicy.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\Microsoft.AspNetCore.Cors.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\Microsoft.AspNetCore.Cryptography.Internal.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\Microsoft.AspNetCore.Cryptography.KeyDerivation.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\Microsoft.AspNetCore.DataProtection.Abstractions.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\Microsoft.AspNetCore.DataProtection.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\Microsoft.AspNetCore.DataProtection.Extensions.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\Microsoft.AspNetCore.Diagnostics.Abstractions.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\Microsoft.AspNetCore.Diagnostics.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\Microsoft.AspNetCore.Diagnostics.HealthChecks.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\Microsoft.AspNetCore.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\Microsoft.AspNetCore.HostFiltering.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\Microsoft.AspNetCore.Hosting.Abstractions.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\Microsoft.AspNetCore.Hosting.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\Microsoft.AspNetCore.Hosting.Server.Abstractions.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\Microsoft.AspNetCore.Html.Abstractions.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\Microsoft.AspNetCore.Http.Abstractions.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\Microsoft.AspNetCore.Http.Connections.Common.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\Microsoft.AspNetCore.Http.Connections.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\Microsoft.AspNetCore.Http.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\Microsoft.AspNetCore.Http.Extensions.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\Microsoft.AspNetCore.Http.Features.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\Microsoft.AspNetCore.Http.Results.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\Microsoft.AspNetCore.HttpLogging.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\Microsoft.AspNetCore.HttpOverrides.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\Microsoft.AspNetCore.HttpsPolicy.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\Microsoft.AspNetCore.Identity.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\Microsoft.AspNetCore.Localization.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\Microsoft.AspNetCore.Localization.Routing.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\Microsoft.AspNetCore.Metadata.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\Microsoft.AspNetCore.Mvc.Abstractions.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\Microsoft.AspNetCore.Mvc.ApiExplorer.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\Microsoft.AspNetCore.Mvc.Core.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\Microsoft.AspNetCore.Mvc.Cors.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\Microsoft.AspNetCore.Mvc.DataAnnotations.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\Microsoft.AspNetCore.Mvc.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\Microsoft.AspNetCore.Mvc.Formatters.Json.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\Microsoft.AspNetCore.Mvc.Formatters.Xml.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\Microsoft.AspNetCore.Mvc.Localization.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\Microsoft.AspNetCore.Mvc.Razor.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\Microsoft.AspNetCore.Mvc.RazorPages.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\Microsoft.AspNetCore.Mvc.TagHelpers.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\Microsoft.AspNetCore.Mvc.ViewFeatures.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\Microsoft.AspNetCore.OutputCaching.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\Microsoft.AspNetCore.RateLimiting.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\Microsoft.AspNetCore.Razor.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\Microsoft.AspNetCore.Razor.Runtime.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\Microsoft.AspNetCore.RequestDecompression.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\Microsoft.AspNetCore.ResponseCaching.Abstractions.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\Microsoft.AspNetCore.ResponseCaching.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\Microsoft.AspNetCore.ResponseCompression.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\Microsoft.AspNetCore.Rewrite.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\Microsoft.AspNetCore.Routing.Abstractions.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\Microsoft.AspNetCore.Routing.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\Microsoft.AspNetCore.Server.HttpSys.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\Microsoft.AspNetCore.Server.IIS.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\Microsoft.AspNetCore.Server.IISIntegration.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\Microsoft.AspNetCore.Server.Kestrel.Core.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\Microsoft.AspNetCore.Server.Kestrel.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\Microsoft.AspNetCore.Server.Kestrel.Transport.NamedPipes.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\Microsoft.AspNetCore.Server.Kestrel.Transport.Quic.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\Microsoft.AspNetCore.Session.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\Microsoft.AspNetCore.SignalR.Common.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\Microsoft.AspNetCore.SignalR.Core.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\Microsoft.AspNetCore.SignalR.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\Microsoft.AspNetCore.SignalR.Protocols.Json.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\Microsoft.AspNetCore.StaticFiles.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\Microsoft.AspNetCore.WebSockets.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\Microsoft.AspNetCore.WebUtilities.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\Microsoft.CSharp.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\Microsoft.Extensions.Caching.Abstractions.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\Microsoft.Extensions.Caching.Memory.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\Microsoft.Extensions.Configuration.Abstractions.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\Microsoft.Extensions.Configuration.Binder.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\Microsoft.Extensions.Configuration.CommandLine.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\Microsoft.Extensions.Configuration.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\Microsoft.Extensions.Configuration.EnvironmentVariables.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\Microsoft.Extensions.Configuration.FileExtensions.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\Microsoft.Extensions.Configuration.Ini.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\Microsoft.Extensions.Configuration.Json.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\Microsoft.Extensions.Configuration.KeyPerFile.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\Microsoft.Extensions.Configuration.UserSecrets.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\Microsoft.Extensions.Configuration.Xml.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\Microsoft.Extensions.DependencyInjection.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\Microsoft.Extensions.Diagnostics.Abstractions.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\Microsoft.Extensions.Diagnostics.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\Microsoft.Extensions.Diagnostics.HealthChecks.Abstractions.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\Microsoft.Extensions.Diagnostics.HealthChecks.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\Microsoft.Extensions.Features.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\Microsoft.Extensions.FileProviders.Abstractions.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\Microsoft.Extensions.FileProviders.Composite.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\Microsoft.Extensions.FileProviders.Embedded.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\Microsoft.Extensions.FileProviders.Physical.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\Microsoft.Extensions.FileSystemGlobbing.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\Microsoft.Extensions.Hosting.Abstractions.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\Microsoft.Extensions.Hosting.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\Microsoft.Extensions.Http.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\Microsoft.Extensions.Identity.Core.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\Microsoft.Extensions.Identity.Stores.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\Microsoft.Extensions.Localization.Abstractions.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\Microsoft.Extensions.Localization.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\Microsoft.Extensions.Logging.Configuration.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\Microsoft.Extensions.Logging.Console.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\Microsoft.Extensions.Logging.Debug.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\Microsoft.Extensions.Logging.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\Microsoft.Extensions.Logging.EventLog.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\Microsoft.Extensions.Logging.EventSource.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\Microsoft.Extensions.Logging.TraceSource.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\Microsoft.Extensions.ObjectPool.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\Microsoft.Extensions.Options.ConfigurationExtensions.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\Microsoft.Extensions.Options.DataAnnotations.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\Microsoft.Extensions.Options.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\Microsoft.Extensions.Primitives.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\Microsoft.Extensions.WebEncoders.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\Microsoft.JSInterop.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\Microsoft.Net.Http.Headers.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\Microsoft.VisualBasic.Core.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\Microsoft.VisualBasic.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\Microsoft.Win32.Primitives.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\Microsoft.Win32.Registry.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\mscorlib.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\netstandard.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\System.AppContext.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\System.Buffers.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\System.Collections.Concurrent.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\System.Collections.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\System.Collections.Immutable.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\System.Collections.NonGeneric.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\System.Collections.Specialized.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\System.ComponentModel.Annotations.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\System.ComponentModel.DataAnnotations.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\System.ComponentModel.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\System.ComponentModel.EventBasedAsync.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\System.ComponentModel.Primitives.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\System.ComponentModel.TypeConverter.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\System.Configuration.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\System.Console.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\System.Core.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\System.Data.Common.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\System.Data.DataSetExtensions.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\System.Data.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\System.Diagnostics.Contracts.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\System.Diagnostics.Debug.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\System.Diagnostics.EventLog.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\System.Diagnostics.FileVersionInfo.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\System.Diagnostics.Process.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\System.Diagnostics.StackTrace.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\System.Diagnostics.TextWriterTraceListener.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\System.Diagnostics.Tools.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\System.Diagnostics.TraceSource.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\System.Diagnostics.Tracing.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\System.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\System.Drawing.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\System.Drawing.Primitives.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\System.Dynamic.Runtime.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\System.Formats.Asn1.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\System.Formats.Tar.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\System.Globalization.Calendars.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\System.Globalization.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\System.Globalization.Extensions.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\System.IO.Compression.Brotli.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\System.IO.Compression.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\System.IO.Compression.FileSystem.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\System.IO.Compression.ZipFile.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\System.IO.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\System.IO.FileSystem.AccessControl.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\System.IO.FileSystem.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\System.IO.FileSystem.DriveInfo.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\System.IO.FileSystem.Primitives.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\System.IO.FileSystem.Watcher.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\System.IO.IsolatedStorage.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\System.IO.MemoryMappedFiles.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\System.IO.Pipelines.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\System.IO.Pipes.AccessControl.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\System.IO.Pipes.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\System.IO.UnmanagedMemoryStream.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\System.Linq.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\System.Linq.Expressions.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\System.Linq.Parallel.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\System.Linq.Queryable.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\System.Memory.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\System.Net.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\System.Net.Http.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\System.Net.Http.Json.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\System.Net.HttpListener.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\System.Net.Mail.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\System.Net.NameResolution.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\System.Net.NetworkInformation.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\System.Net.Ping.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\System.Net.Primitives.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\System.Net.Quic.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\System.Net.Requests.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\System.Net.Security.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\System.Net.ServicePoint.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\System.Net.Sockets.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\System.Net.WebClient.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\System.Net.WebHeaderCollection.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\System.Net.WebProxy.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\System.Net.WebSockets.Client.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\System.Net.WebSockets.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\System.Numerics.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\System.Numerics.Vectors.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\System.ObjectModel.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\System.Reflection.DispatchProxy.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\System.Reflection.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\System.Reflection.Emit.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\System.Reflection.Emit.ILGeneration.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\System.Reflection.Emit.Lightweight.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\System.Reflection.Extensions.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\System.Reflection.Metadata.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\System.Reflection.Primitives.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\System.Reflection.TypeExtensions.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\System.Resources.Reader.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\System.Resources.ResourceManager.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\System.Resources.Writer.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\System.Runtime.CompilerServices.VisualC.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\System.Runtime.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\System.Runtime.Extensions.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\System.Runtime.Handles.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\System.Runtime.InteropServices.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\System.Runtime.InteropServices.JavaScript.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\System.Runtime.InteropServices.RuntimeInformation.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\System.Runtime.Intrinsics.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\System.Runtime.Loader.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\System.Runtime.Numerics.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\System.Runtime.Serialization.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\System.Runtime.Serialization.Formatters.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\System.Runtime.Serialization.Json.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\System.Runtime.Serialization.Primitives.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\System.Runtime.Serialization.Xml.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\System.Security.AccessControl.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\System.Security.Claims.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\System.Security.Cryptography.Algorithms.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\System.Security.Cryptography.Cng.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\System.Security.Cryptography.Csp.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\System.Security.Cryptography.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\System.Security.Cryptography.Encoding.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\System.Security.Cryptography.OpenSsl.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\System.Security.Cryptography.Primitives.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\System.Security.Cryptography.X509Certificates.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\System.Security.Cryptography.Xml.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\System.Security.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\System.Security.Principal.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\System.Security.Principal.Windows.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\System.Security.SecureString.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\System.ServiceModel.Web.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\System.ServiceProcess.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\System.Text.Encoding.CodePages.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\System.Text.Encoding.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\System.Text.Encoding.Extensions.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\System.Text.Encodings.Web.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\System.Text.Json.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\System.Text.RegularExpressions.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\System.Threading.Channels.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\System.Threading.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\System.Threading.Overlapped.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\System.Threading.RateLimiting.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\System.Threading.Tasks.Dataflow.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\System.Threading.Tasks.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\System.Threading.Tasks.Extensions.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\System.Threading.Tasks.Parallel.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\System.Threading.Thread.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\System.Threading.ThreadPool.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\System.Threading.Timer.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\System.Transactions.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\System.Transactions.Local.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\System.ValueTuple.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\System.Web.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\System.Web.HttpUtility.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\System.Windows.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\System.Xml.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\System.Xml.Linq.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\System.Xml.ReaderWriter.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\System.Xml.Serialization.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\System.Xml.XDocument.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\System.Xml.XmlDocument.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\System.Xml.XmlSerializer.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\System.Xml.XPath.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\System.Xml.XPath.XDocument.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\WindowsBase.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\Azure.Core.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\Azure.Identity.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\ClosedXML.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\ClosedXML.Parser.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\CsvHelper.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\DocumentFormat.OpenXml.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\DocumentFormat.OpenXml.Framework.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\ExcelNumberFormat.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\Microsoft.AspNetCore.Mvc.Testing.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\Microsoft.AspNetCore.TestHost.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\Microsoft.VisualStudio.CodeCoverage.Shim.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\Microsoft.Data.SqlClient.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.InMemory.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Relational.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\Microsoft.Extensions.Caching.Memory.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\Microsoft.Extensions.Configuration.Binder.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\Microsoft.Extensions.Configuration.FileExtensions.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\Microsoft.Extensions.Configuration.Json.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\Microsoft.Extensions.Configuration.UserSecrets.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\Microsoft.Extensions.DependencyModel.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\Microsoft.Extensions.Diagnostics.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\Microsoft.Extensions.Diagnostics.Abstractions.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\Microsoft.Extensions.Hosting.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\Microsoft.Extensions.Hosting.Abstractions.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\Microsoft.Extensions.Http.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\Microsoft.Extensions.Logging.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\Microsoft.Extensions.Logging.Configuration.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\Microsoft.Extensions.Logging.Console.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\Microsoft.Extensions.Logging.Debug.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\Microsoft.Extensions.Logging.EventLog.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\Microsoft.Extensions.Logging.EventSource.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\Microsoft.Extensions.Options.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\Microsoft.Identity.Client.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\Microsoft.Identity.Client.Extensions.Msal.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\Microsoft.IdentityModel.Abstractions.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\Microsoft.IdentityModel.Logging.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\Microsoft.IdentityModel.Tokens.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\Microsoft.OpenApi.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\Microsoft.SqlServer.Server.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\Microsoft.TestPlatform.CoreUtilities.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\Microsoft.TestPlatform.PlatformAbstractions.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\Microsoft.VisualStudio.TestPlatform.ObjectModel.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\Microsoft.TestPlatform.CommunicationUtilities.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\Microsoft.TestPlatform.CrossPlatEngine.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\Microsoft.TestPlatform.Utilities.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\Microsoft.VisualStudio.TestPlatform.Common.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\Microsoft.Win32.SystemEvents.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\Newtonsoft.Json.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\Opc.Ua.Client.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\Opc.Ua.Configuration.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\Opc.Ua.Core.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\Opc.Ua.Security.Certificates.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\RBush.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\SixLabors.Fonts.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\System.ClientModel.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\System.Configuration.ConfigurationManager.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\System.Diagnostics.DiagnosticSource.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\System.Diagnostics.EventLog.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\System.Drawing.Common.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\System.IdentityModel.Tokens.Jwt.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\System.IO.Packaging.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\System.Memory.Data.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\System.Runtime.Caching.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\System.Security.Cryptography.ProtectedData.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\System.Security.Permissions.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\System.Windows.Extensions.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\xunit.abstractions.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\xunit.assert.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\xunit.core.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\xunit.execution.dotnet.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\cs\Microsoft.TestPlatform.CoreUtilities.resources.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\cs\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\de\Microsoft.TestPlatform.CoreUtilities.resources.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\de\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\es\Microsoft.TestPlatform.CoreUtilities.resources.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\es\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\fr\Microsoft.TestPlatform.CoreUtilities.resources.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\fr\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\it\Microsoft.TestPlatform.CoreUtilities.resources.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\it\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\ja\Microsoft.TestPlatform.CoreUtilities.resources.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\ja\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\ko\Microsoft.TestPlatform.CoreUtilities.resources.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\ko\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\pl\Microsoft.TestPlatform.CoreUtilities.resources.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\pl\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\pt-BR\Microsoft.TestPlatform.CoreUtilities.resources.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\pt-BR\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\ru\Microsoft.TestPlatform.CoreUtilities.resources.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\ru\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\tr\Microsoft.TestPlatform.CoreUtilities.resources.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\tr\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\zh-Hans\Microsoft.TestPlatform.CoreUtilities.resources.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\zh-Hans\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\zh-Hant\Microsoft.TestPlatform.CoreUtilities.resources.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\zh-Hant\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\cs\Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\cs\Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\cs\Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\de\Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\de\Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\de\Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\es\Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\es\Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\es\Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\fr\Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\fr\Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\fr\Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\it\Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\it\Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\it\Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\ja\Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\ja\Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\ja\Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\ko\Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\ko\Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\ko\Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\pl\Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\pl\Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\pl\Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\pt-BR\Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\pt-BR\Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\pt-BR\Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\ru\Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\ru\Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\ru\Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\tr\Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\tr\Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\tr\Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\zh-Hans\Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\zh-Hans\Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\zh-Hans\Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\zh-Hant\Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\zh-Hant\Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\zh-Hant\Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Win32.SystemEvents.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\runtimes\win\lib\net8.0\System.Diagnostics.EventLog.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\runtimes\unix\lib\net6.0\System.Drawing.Common.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Drawing.Common.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Security.Cryptography.ProtectedData.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Windows.Extensions.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\Procemmex.Api.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\Procemmex.Application.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\Procemmex.Domain.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\Procemmex.Infrastructure.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\Procemmex.Domain.pdb
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\Procemmex.Application.pdb
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\Procemmex.Infrastructure.pdb
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\Procemmex.Api.pdb
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\obj\Debug\net8.0\Procemme.D2FF1323.Up2Date
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\obj\Debug\net8.0\Procemmex.Tests.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\obj\Debug\net8.0\refint\Procemmex.Tests.dll
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\obj\Debug\net8.0\Procemmex.Tests.pdb
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\obj\Debug\net8.0\Procemmex.Tests.genruntimeconfig.cache
+C:\Users\INFOPORTAL\Documents\New project\Procemmex\tests\Procemmex.Tests\obj\Debug\net8.0\ref\Procemmex.Tests.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\obj\Debug\net8.0\Procemmex.Tests.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\obj\Debug\net8.0\refint\Procemmex.Tests.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\obj\Debug\net8.0\Procemmex.Tests.pdb
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\.msCoverageSourceRootsMapping_Procemmex.Tests
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\appsettings.Development.json
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\appsettings.json
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\Procemmex.Api.staticwebassets.endpoints.json
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\testhost.exe
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\testhost.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\xunit.runner.visualstudio.testadapter.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\xunit.runner.reporters.netcoreapp10.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\xunit.runner.utility.netcoreapp10.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\Procemmex.Api.deps.json
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\Procemmex.Api.runtimeconfig.json
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\Procemmex.Api.exe
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\MvcTestingAppManifest.json
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\Procemmex.Tests.deps.json
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\Procemmex.Tests.runtimeconfig.json
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\Procemmex.Tests.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\Procemmex.Tests.pdb
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\Microsoft.AspNetCore.Antiforgery.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\Microsoft.AspNetCore.Authentication.Abstractions.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\Microsoft.AspNetCore.Authentication.BearerToken.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\Microsoft.AspNetCore.Authentication.Cookies.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\Microsoft.AspNetCore.Authentication.Core.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\Microsoft.AspNetCore.Authentication.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\Microsoft.AspNetCore.Authentication.OAuth.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\Microsoft.AspNetCore.Authorization.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\Microsoft.AspNetCore.Authorization.Policy.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\Microsoft.AspNetCore.Components.Authorization.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\Microsoft.AspNetCore.Components.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\Microsoft.AspNetCore.Components.Endpoints.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\Microsoft.AspNetCore.Components.Forms.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\Microsoft.AspNetCore.Components.Server.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\Microsoft.AspNetCore.Components.Web.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\Microsoft.AspNetCore.Connections.Abstractions.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\Microsoft.AspNetCore.CookiePolicy.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\Microsoft.AspNetCore.Cors.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\Microsoft.AspNetCore.Cryptography.Internal.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\Microsoft.AspNetCore.Cryptography.KeyDerivation.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\Microsoft.AspNetCore.DataProtection.Abstractions.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\Microsoft.AspNetCore.DataProtection.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\Microsoft.AspNetCore.DataProtection.Extensions.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\Microsoft.AspNetCore.Diagnostics.Abstractions.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\Microsoft.AspNetCore.Diagnostics.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\Microsoft.AspNetCore.Diagnostics.HealthChecks.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\Microsoft.AspNetCore.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\Microsoft.AspNetCore.HostFiltering.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\Microsoft.AspNetCore.Hosting.Abstractions.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\Microsoft.AspNetCore.Hosting.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\Microsoft.AspNetCore.Hosting.Server.Abstractions.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\Microsoft.AspNetCore.Html.Abstractions.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\Microsoft.AspNetCore.Http.Abstractions.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\Microsoft.AspNetCore.Http.Connections.Common.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\Microsoft.AspNetCore.Http.Connections.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\Microsoft.AspNetCore.Http.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\Microsoft.AspNetCore.Http.Extensions.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\Microsoft.AspNetCore.Http.Features.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\Microsoft.AspNetCore.Http.Results.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\Microsoft.AspNetCore.HttpLogging.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\Microsoft.AspNetCore.HttpOverrides.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\Microsoft.AspNetCore.HttpsPolicy.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\Microsoft.AspNetCore.Identity.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\Microsoft.AspNetCore.Localization.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\Microsoft.AspNetCore.Localization.Routing.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\Microsoft.AspNetCore.Metadata.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\Microsoft.AspNetCore.Mvc.Abstractions.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\Microsoft.AspNetCore.Mvc.ApiExplorer.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\Microsoft.AspNetCore.Mvc.Core.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\Microsoft.AspNetCore.Mvc.Cors.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\Microsoft.AspNetCore.Mvc.DataAnnotations.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\Microsoft.AspNetCore.Mvc.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\Microsoft.AspNetCore.Mvc.Formatters.Json.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\Microsoft.AspNetCore.Mvc.Formatters.Xml.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\Microsoft.AspNetCore.Mvc.Localization.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\Microsoft.AspNetCore.Mvc.Razor.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\Microsoft.AspNetCore.Mvc.RazorPages.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\Microsoft.AspNetCore.Mvc.TagHelpers.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\Microsoft.AspNetCore.Mvc.ViewFeatures.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\Microsoft.AspNetCore.OutputCaching.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\Microsoft.AspNetCore.RateLimiting.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\Microsoft.AspNetCore.Razor.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\Microsoft.AspNetCore.Razor.Runtime.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\Microsoft.AspNetCore.RequestDecompression.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\Microsoft.AspNetCore.ResponseCaching.Abstractions.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\Microsoft.AspNetCore.ResponseCaching.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\Microsoft.AspNetCore.ResponseCompression.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\Microsoft.AspNetCore.Rewrite.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\Microsoft.AspNetCore.Routing.Abstractions.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\Microsoft.AspNetCore.Routing.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\Microsoft.AspNetCore.Server.HttpSys.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\Microsoft.AspNetCore.Server.IIS.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\Microsoft.AspNetCore.Server.IISIntegration.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\Microsoft.AspNetCore.Server.Kestrel.Core.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\Microsoft.AspNetCore.Server.Kestrel.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\Microsoft.AspNetCore.Server.Kestrel.Transport.NamedPipes.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\Microsoft.AspNetCore.Server.Kestrel.Transport.Quic.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\Microsoft.AspNetCore.Session.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\Microsoft.AspNetCore.SignalR.Common.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\Microsoft.AspNetCore.SignalR.Core.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\Microsoft.AspNetCore.SignalR.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\Microsoft.AspNetCore.SignalR.Protocols.Json.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\Microsoft.AspNetCore.StaticFiles.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\Microsoft.AspNetCore.WebSockets.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\Microsoft.AspNetCore.WebUtilities.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\Microsoft.CSharp.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\Microsoft.Extensions.Caching.Abstractions.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\Microsoft.Extensions.Caching.Memory.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\Microsoft.Extensions.Configuration.Abstractions.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\Microsoft.Extensions.Configuration.Binder.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\Microsoft.Extensions.Configuration.CommandLine.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\Microsoft.Extensions.Configuration.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\Microsoft.Extensions.Configuration.EnvironmentVariables.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\Microsoft.Extensions.Configuration.FileExtensions.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\Microsoft.Extensions.Configuration.Ini.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\Microsoft.Extensions.Configuration.Json.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\Microsoft.Extensions.Configuration.KeyPerFile.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\Microsoft.Extensions.Configuration.UserSecrets.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\Microsoft.Extensions.Configuration.Xml.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\Microsoft.Extensions.DependencyInjection.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\Microsoft.Extensions.Diagnostics.Abstractions.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\Microsoft.Extensions.Diagnostics.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\Microsoft.Extensions.Diagnostics.HealthChecks.Abstractions.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\Microsoft.Extensions.Diagnostics.HealthChecks.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\Microsoft.Extensions.Features.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\Microsoft.Extensions.FileProviders.Abstractions.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\Microsoft.Extensions.FileProviders.Composite.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\Microsoft.Extensions.FileProviders.Embedded.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\Microsoft.Extensions.FileProviders.Physical.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\Microsoft.Extensions.FileSystemGlobbing.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\Microsoft.Extensions.Hosting.Abstractions.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\Microsoft.Extensions.Hosting.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\Microsoft.Extensions.Http.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\Microsoft.Extensions.Identity.Core.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\Microsoft.Extensions.Identity.Stores.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\Microsoft.Extensions.Localization.Abstractions.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\Microsoft.Extensions.Localization.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\Microsoft.Extensions.Logging.Configuration.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\Microsoft.Extensions.Logging.Console.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\Microsoft.Extensions.Logging.Debug.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\Microsoft.Extensions.Logging.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\Microsoft.Extensions.Logging.EventLog.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\Microsoft.Extensions.Logging.EventSource.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\Microsoft.Extensions.Logging.TraceSource.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\Microsoft.Extensions.ObjectPool.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\Microsoft.Extensions.Options.ConfigurationExtensions.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\Microsoft.Extensions.Options.DataAnnotations.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\Microsoft.Extensions.Options.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\Microsoft.Extensions.Primitives.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\Microsoft.Extensions.WebEncoders.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\Microsoft.JSInterop.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\Microsoft.Net.Http.Headers.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\Microsoft.VisualBasic.Core.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\Microsoft.VisualBasic.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\Microsoft.Win32.Primitives.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\Microsoft.Win32.Registry.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\mscorlib.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\netstandard.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\System.AppContext.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\System.Buffers.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\System.Collections.Concurrent.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\System.Collections.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\System.Collections.Immutable.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\System.Collections.NonGeneric.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\System.Collections.Specialized.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\System.ComponentModel.Annotations.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\System.ComponentModel.DataAnnotations.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\System.ComponentModel.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\System.ComponentModel.EventBasedAsync.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\System.ComponentModel.Primitives.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\System.ComponentModel.TypeConverter.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\System.Configuration.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\System.Console.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\System.Core.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\System.Data.Common.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\System.Data.DataSetExtensions.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\System.Data.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\System.Diagnostics.Contracts.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\System.Diagnostics.Debug.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\System.Diagnostics.EventLog.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\System.Diagnostics.FileVersionInfo.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\System.Diagnostics.Process.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\System.Diagnostics.StackTrace.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\System.Diagnostics.TextWriterTraceListener.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\System.Diagnostics.Tools.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\System.Diagnostics.TraceSource.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\System.Diagnostics.Tracing.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\System.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\System.Drawing.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\System.Drawing.Primitives.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\System.Dynamic.Runtime.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\System.Formats.Asn1.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\System.Formats.Tar.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\System.Globalization.Calendars.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\System.Globalization.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\System.Globalization.Extensions.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\System.IO.Compression.Brotli.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\System.IO.Compression.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\System.IO.Compression.FileSystem.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\System.IO.Compression.ZipFile.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\System.IO.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\System.IO.FileSystem.AccessControl.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\System.IO.FileSystem.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\System.IO.FileSystem.DriveInfo.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\System.IO.FileSystem.Primitives.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\System.IO.FileSystem.Watcher.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\System.IO.IsolatedStorage.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\System.IO.MemoryMappedFiles.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\System.IO.Pipelines.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\System.IO.Pipes.AccessControl.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\System.IO.Pipes.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\System.IO.UnmanagedMemoryStream.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\System.Linq.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\System.Linq.Expressions.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\System.Linq.Parallel.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\System.Linq.Queryable.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\System.Memory.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\System.Net.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\System.Net.Http.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\System.Net.Http.Json.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\System.Net.HttpListener.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\System.Net.Mail.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\System.Net.NameResolution.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\System.Net.NetworkInformation.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\System.Net.Ping.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\System.Net.Primitives.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\System.Net.Quic.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\System.Net.Requests.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\System.Net.Security.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\System.Net.ServicePoint.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\System.Net.Sockets.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\System.Net.WebClient.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\System.Net.WebHeaderCollection.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\System.Net.WebProxy.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\System.Net.WebSockets.Client.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\System.Net.WebSockets.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\System.Numerics.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\System.Numerics.Vectors.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\System.ObjectModel.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\System.Reflection.DispatchProxy.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\System.Reflection.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\System.Reflection.Emit.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\System.Reflection.Emit.ILGeneration.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\System.Reflection.Emit.Lightweight.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\System.Reflection.Extensions.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\System.Reflection.Metadata.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\System.Reflection.Primitives.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\System.Reflection.TypeExtensions.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\System.Resources.Reader.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\System.Resources.ResourceManager.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\System.Resources.Writer.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\System.Runtime.CompilerServices.Unsafe.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\System.Runtime.CompilerServices.VisualC.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\System.Runtime.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\System.Runtime.Extensions.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\System.Runtime.Handles.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\System.Runtime.InteropServices.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\System.Runtime.InteropServices.JavaScript.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\System.Runtime.InteropServices.RuntimeInformation.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\System.Runtime.Intrinsics.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\System.Runtime.Loader.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\System.Runtime.Numerics.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\System.Runtime.Serialization.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\System.Runtime.Serialization.Formatters.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\System.Runtime.Serialization.Json.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\System.Runtime.Serialization.Primitives.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\System.Runtime.Serialization.Xml.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\System.Security.AccessControl.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\System.Security.Claims.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\System.Security.Cryptography.Algorithms.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\System.Security.Cryptography.Cng.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\System.Security.Cryptography.Csp.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\System.Security.Cryptography.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\System.Security.Cryptography.Encoding.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\System.Security.Cryptography.OpenSsl.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\System.Security.Cryptography.Primitives.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\System.Security.Cryptography.X509Certificates.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\System.Security.Cryptography.Xml.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\System.Security.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\System.Security.Principal.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\System.Security.Principal.Windows.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\System.Security.SecureString.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\System.ServiceModel.Web.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\System.ServiceProcess.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\System.Text.Encoding.CodePages.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\System.Text.Encoding.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\System.Text.Encoding.Extensions.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\System.Text.Encodings.Web.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\System.Text.Json.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\System.Text.RegularExpressions.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\System.Threading.Channels.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\System.Threading.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\System.Threading.Overlapped.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\System.Threading.RateLimiting.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\System.Threading.Tasks.Dataflow.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\System.Threading.Tasks.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\System.Threading.Tasks.Extensions.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\System.Threading.Tasks.Parallel.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\System.Threading.Thread.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\System.Threading.ThreadPool.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\System.Threading.Timer.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\System.Transactions.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\System.Transactions.Local.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\System.ValueTuple.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\System.Web.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\System.Web.HttpUtility.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\System.Windows.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\System.Xml.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\System.Xml.Linq.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\System.Xml.ReaderWriter.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\System.Xml.Serialization.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\System.Xml.XDocument.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\System.Xml.XmlDocument.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\System.Xml.XmlSerializer.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\System.Xml.XPath.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\System.Xml.XPath.XDocument.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\refs\WindowsBase.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\Azure.Core.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\Azure.Identity.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\ClosedXML.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\ClosedXML.Parser.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\CsvHelper.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\DocumentFormat.OpenXml.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\DocumentFormat.OpenXml.Framework.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\ExcelNumberFormat.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\Microsoft.AspNetCore.Mvc.Testing.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\Microsoft.AspNetCore.TestHost.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\Microsoft.Bcl.AsyncInterfaces.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\Microsoft.VisualStudio.CodeCoverage.Shim.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\Microsoft.Data.SqlClient.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.InMemory.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Relational.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\Microsoft.Extensions.Caching.Memory.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\Microsoft.Extensions.Configuration.Binder.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\Microsoft.Extensions.Configuration.FileExtensions.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\Microsoft.Extensions.Configuration.Json.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\Microsoft.Extensions.Configuration.UserSecrets.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\Microsoft.Extensions.DependencyModel.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\Microsoft.Extensions.Diagnostics.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\Microsoft.Extensions.Diagnostics.Abstractions.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\Microsoft.Extensions.Hosting.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\Microsoft.Extensions.Hosting.Abstractions.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\Microsoft.Extensions.Http.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\Microsoft.Extensions.Logging.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\Microsoft.Extensions.Logging.Abstractions.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\Microsoft.Extensions.Logging.Configuration.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\Microsoft.Extensions.Logging.Console.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\Microsoft.Extensions.Logging.Debug.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\Microsoft.Extensions.Logging.EventLog.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\Microsoft.Extensions.Logging.EventSource.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\Microsoft.Extensions.Options.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\Microsoft.Identity.Client.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\Microsoft.Identity.Client.Extensions.Msal.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\Microsoft.IdentityModel.Abstractions.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\Microsoft.IdentityModel.JsonWebTokens.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\Microsoft.IdentityModel.Logging.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\Microsoft.IdentityModel.Tokens.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\Microsoft.OpenApi.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\Microsoft.SqlServer.Server.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\Microsoft.TestPlatform.CoreUtilities.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\Microsoft.TestPlatform.PlatformAbstractions.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\Microsoft.VisualStudio.TestPlatform.ObjectModel.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\Microsoft.TestPlatform.CommunicationUtilities.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\Microsoft.TestPlatform.CrossPlatEngine.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\Microsoft.TestPlatform.Utilities.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\Microsoft.VisualStudio.TestPlatform.Common.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\Microsoft.Win32.SystemEvents.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\Newtonsoft.Json.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\Opc.Ua.Client.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\Opc.Ua.Configuration.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\Opc.Ua.Core.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\Opc.Ua.Security.Certificates.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\RBush.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\SixLabors.Fonts.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\System.ClientModel.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\System.Configuration.ConfigurationManager.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\System.Diagnostics.DiagnosticSource.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\System.Diagnostics.EventLog.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\System.Drawing.Common.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\System.IdentityModel.Tokens.Jwt.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\System.IO.Packaging.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\System.Memory.Data.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\System.Runtime.Caching.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\System.Security.Cryptography.ProtectedData.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\System.Security.Permissions.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\System.Windows.Extensions.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\xunit.abstractions.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\xunit.assert.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\xunit.core.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\xunit.execution.dotnet.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\cs\Microsoft.TestPlatform.CoreUtilities.resources.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\cs\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\de\Microsoft.TestPlatform.CoreUtilities.resources.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\de\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\es\Microsoft.TestPlatform.CoreUtilities.resources.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\es\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\fr\Microsoft.TestPlatform.CoreUtilities.resources.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\fr\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\it\Microsoft.TestPlatform.CoreUtilities.resources.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\it\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\ja\Microsoft.TestPlatform.CoreUtilities.resources.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\ja\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\ko\Microsoft.TestPlatform.CoreUtilities.resources.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\ko\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\pl\Microsoft.TestPlatform.CoreUtilities.resources.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\pl\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\pt-BR\Microsoft.TestPlatform.CoreUtilities.resources.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\pt-BR\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\ru\Microsoft.TestPlatform.CoreUtilities.resources.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\ru\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\tr\Microsoft.TestPlatform.CoreUtilities.resources.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\tr\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\zh-Hans\Microsoft.TestPlatform.CoreUtilities.resources.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\zh-Hans\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\zh-Hant\Microsoft.TestPlatform.CoreUtilities.resources.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\zh-Hant\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\cs\Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\cs\Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\cs\Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\de\Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\de\Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\de\Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\es\Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\es\Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\es\Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\fr\Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\fr\Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\fr\Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\it\Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\it\Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\it\Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\ja\Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\ja\Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\ja\Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\ko\Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\ko\Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\ko\Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\pl\Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\pl\Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\pl\Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\pt-BR\Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\pt-BR\Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\pt-BR\Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\ru\Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\ru\Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\ru\Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\tr\Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\tr\Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\tr\Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\zh-Hans\Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\zh-Hans\Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\zh-Hans\Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\zh-Hant\Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\zh-Hant\Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\zh-Hant\Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Win32.SystemEvents.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\runtimes\win\lib\net8.0\System.Diagnostics.EventLog.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\runtimes\unix\lib\net6.0\System.Drawing.Common.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Drawing.Common.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Security.Cryptography.ProtectedData.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Windows.Extensions.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\Procemmex.Api.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\Procemmex.Application.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\Procemmex.Domain.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\Procemmex.Infrastructure.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\Procemmex.Domain.pdb
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\Procemmex.Application.pdb
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\Procemmex.Infrastructure.pdb
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Debug\net8.0\Procemmex.Api.pdb
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\obj\Debug\net8.0\Procemmex.Tests.csproj.AssemblyReference.cache
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\obj\Debug\net8.0\MvcTestingAppManifest.json
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\obj\Debug\net8.0\Procemmex.Tests.GeneratedMSBuildEditorConfig.editorconfig
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\obj\Debug\net8.0\Procemmex.Tests.AssemblyInfoInputs.cache
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\obj\Debug\net8.0\Procemmex.Tests.AssemblyInfo.cs
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\obj\Debug\net8.0\Procemmex.Tests.csproj.CoreCompileInputs.cache
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\obj\Debug\net8.0\Procemme.D2FF1323.Up2Date
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\obj\Debug\net8.0\Procemmex.Tests.genruntimeconfig.cache
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\obj\Debug\net8.0\ref\Procemmex.Tests.dll

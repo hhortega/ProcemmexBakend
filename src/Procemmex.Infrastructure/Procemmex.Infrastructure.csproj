@@ -1,0 +1,5 @@
+<Project Sdk="Microsoft.NET.Sdk">
+ <ItemGroup><ProjectReference Include="..\Procemmex.Domain\Procemmex.Domain.csproj" /><ProjectReference Include="..\Procemmex.Application\Procemmex.Application.csproj" /></ItemGroup>
+ <ItemGroup><PackageReference Include="Microsoft.EntityFrameworkCore.SqlServer" Version="8.0.18" /><PackageReference Include="Microsoft.EntityFrameworkCore.Design" Version="8.0.18"><PrivateAssets>all</PrivateAssets></PackageReference><PackageReference Include="Microsoft.Extensions.Http" Version="8.0.1" /><PackageReference Include="CsvHelper" Version="33.0.1" /><PackageReference Include="ClosedXML" Version="0.104.2" /><PackageReference Include="OPCFoundation.NetStandard.Opc.Ua.Client" Version="1.5.374.158" /></ItemGroup>
+ <ItemGroup><EmbeddedResource Include="..\..\database\legacy-initial-v1.sql" LogicalName="Procemmex.LegacyInitial.sql" /></ItemGroup>
+</Project>
