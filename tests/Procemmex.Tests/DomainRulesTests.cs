@@ -153,4 +153,24 @@ public sealed class DomainRulesTests
         Assert.Equal(2, operation.RegisterOpcCycles(20, 3));
         Assert.Equal(0, operation.PendingOpcCycles);
     }
+
+    [Fact]
+    public void OpcCycleMultiplierProducesSelectedBatch()
+    {
+        var operation = new ProductionOrderOperation();
+        operation.Receive(10);
+
+        Assert.Equal(2, operation.RegisterOpcCycles(3, 3, 2));
+        Assert.Equal(0, operation.PendingOpcCycles);
+    }
+
+    [Fact]
+    public void OpcCycleMultiplierNeverSplitsOrExceedsBatch()
+    {
+        var operation = new ProductionOrderOperation();
+        operation.Receive(3);
+
+        Assert.Equal(2, operation.RegisterOpcCycles(6, 3, 2));
+        Assert.Equal(0, operation.PendingOpcCycles);
+    }
 }

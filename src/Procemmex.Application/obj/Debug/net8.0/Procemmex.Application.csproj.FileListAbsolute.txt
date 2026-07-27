@@ -31,3 +31,4 @@ D:\Proyectos\Procemmex\src\Procemmex.Application\obj\Debug\net8.0\ref\Procemmex.
 C:\Users\INFOPORTAL\AppData\Local\Temp\Procemmex-Swagger-Validation\Procemmex.Application.deps.json
 C:\Users\INFOPORTAL\AppData\Local\Temp\Procemmex-Swagger-Validation\Procemmex.Application.dll
 C:\Users\INFOPORTAL\AppData\Local\Temp\Procemmex-Swagger-Validation\Procemmex.Application.pdb
+D:\Proyectos\Procemmex\src\Procemmex.Application\obj\Debug\net8.0\Procemmex.Application.sourcelink.json

@@ -38,7 +38,7 @@ public sealed class ProductionOrder : Entity
 public sealed class ProductionOrderOperation : Entity
 {
     public Guid ProductionOrderId { get; set; } public ProductionOrder? ProductionOrder { get; set; } public Guid? RouteStepId { get; set; } public PartRouteStep? RouteStep { get; set; } public Guid? StationId { get; set; } public Station? Station { get; set; } public Guid? MachineId { get; set; } public Machine? Machine { get; set; }
-    public int Sequence { get; set; } public string OperationCode { get; set; } = ""; public string Description { get; set; } = ""; public int PlannedQuantity { get; set; } public int InputQuantity { get; private set; } public int OperationGoodQuantity { get; private set; } public int ScrapQuantity { get; private set; } public int ReworkInputQuantity { get; private set; } public int ReworkRecoveredQuantity { get; private set; } public int ReworkScrapQuantity { get; private set; } public int ReworkCycles { get; private set; } public int PendingOpcCycles { get; private set; } public int AvailableOutputQuantity => Math.Max(0, OperationGoodQuantity - TransferredQuantity); public int TransferredQuantity { get; private set; }
+    public int Sequence { get; set; } public string OperationCode { get; set; } = ""; public string Description { get; set; } = ""; public int PlannedQuantity { get; set; } public int InputQuantity { get; private set; } public int OperationGoodQuantity { get; private set; } public int ScrapQuantity { get; private set; } public int ReworkInputQuantity { get; private set; } public int ReworkRecoveredQuantity { get; private set; } public int ReworkScrapQuantity { get; private set; } public int ReworkCycles { get; private set; } public int PendingOpcCycles { get; private set; } public int PiecesPerCycle { get; private set; } = 1; public int AvailableOutputQuantity => Math.Max(0, OperationGoodQuantity - TransferredQuantity); public int TransferredQuantity { get; private set; }
     public OperationStatus Status { get; set; } = OperationStatus.Pending; public DateTimeOffset? StartedAt { get; set; } public DateTimeOffset? CompletedAt { get; set; }
     public void Receive(int quantity) { Ensure(quantity); InputQuantity += quantity; if (Status == OperationStatus.Pending) Status = OperationStatus.Ready; }
     public void ProduceGood(int quantity) { Ensure(quantity); var availableInput = InputQuantity - OperationGoodQuantity - ScrapQuantity; if (quantity > availableInput) throw new DomainException($"La operación sólo tiene {Math.Max(0, availableInput)} pieza(s) disponibles de la estación anterior."); OperationGoodQuantity += quantity; }
@@ -49,16 +49,24 @@ public sealed class ProductionOrderOperation : Entity
     public void AddReplacementRequirement(int quantity) { Ensure(quantity); PlannedQuantity += quantity; if (Status == OperationStatus.Completed) { Status = OperationStatus.Pending; CompletedAt = null; } }
     public void EnsurePlannedQuantity(int quantity) { if (quantity <= PlannedQuantity) return; AddReplacementRequirement(quantity - PlannedQuantity); }
     public void EnsureInputQuantity(int quantity) { if (quantity <= InputQuantity) return; Receive(quantity - InputQuantity); }
-    public int RegisterOpcCycles(int cycleDelta, int cyclesPerPiece)
+    public void SetPiecesPerCycle(int piecesPerCycle)
+    {
+        if (piecesPerCycle is < 1 or > 5) throw new DomainException("Las piezas por ciclo deben estar entre 1 y 5.");
+        PiecesPerCycle = piecesPerCycle;
+    }
+    public int RegisterOpcCycles(int cycleDelta, int cyclesPerPiece, int piecesPerCycle = 1)
     {
         if (cycleDelta <= 0) return 0;
         if (cyclesPerPiece <= 0) throw new DomainException("Los ciclos por pieza deben ser mayores que cero.");
+        if (piecesPerCycle is < 1 or > 5) throw new DomainException("Las piezas por ciclo deben estar entre 1 y 5.");
         var availableInput = Math.Max(0, InputQuantity - OperationGoodQuantity - ScrapQuantity);
         if (availableInput == 0) { PendingOpcCycles = 0; return 0; }
+        var availableBatches = availableInput / piecesPerCycle;
+        if (availableBatches == 0) { PendingOpcCycles = 0; return 0; }
         var totalCycles = checked(PendingOpcCycles + cycleDelta);
-        var completedPieces = Math.Min(availableInput, totalCycles / cyclesPerPiece);
-        PendingOpcCycles = completedPieces == availableInput ? 0 : totalCycles % cyclesPerPiece;
-        return completedPieces;
+        var completedBatches = Math.Min(availableBatches, totalCycles / cyclesPerPiece);
+        PendingOpcCycles = completedBatches == availableBatches ? 0 : totalCycles % cyclesPerPiece;
+        return completedBatches * piecesPerCycle;
     }
     private static void Ensure(int quantity) { if (quantity <= 0) throw new DomainException("La cantidad debe ser mayor que cero."); }
 }

@@ -495,3 +495,4 @@ D:\Proyectos\Procemmex\tests\Procemmex.Tests\obj\Release\net8.0\Procemmex.Tests.
 D:\Proyectos\Procemmex\tests\Procemmex.Tests\obj\Release\net8.0\Procemmex.Tests.genruntimeconfig.cache
 D:\Proyectos\Procemmex\tests\Procemmex.Tests\obj\Release\net8.0\ref\Procemmex.Tests.dll
 D:\Proyectos\Procemmex\tests\Procemmex.Tests\bin\Release\net8.0\Microsoft.AspNetCore.Authentication.JwtBearer.dll
+D:\Proyectos\Procemmex\tests\Procemmex.Tests\obj\Release\net8.0\Procemmex.Tests.sourcelink.json

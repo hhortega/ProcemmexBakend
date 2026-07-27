@@ -346,3 +346,4 @@ C:\Users\INFOPORTAL\AppData\Local\Temp\Procemmex-Swagger-Validation\Procemmex.Ap
 C:\Users\INFOPORTAL\AppData\Local\Temp\Procemmex-Swagger-Validation\Procemmex.Api.dll
 C:\Users\INFOPORTAL\AppData\Local\Temp\Procemmex-Swagger-Validation\Procemmex.Api.pdb
 D:\Proyectos\Procemmex\src\Procemmex.Api\bin\Debug\net8.0\Microsoft.AspNetCore.Authentication.JwtBearer.dll
+D:\Proyectos\Procemmex\src\Procemmex.Api\obj\Debug\net8.0\Procemmex.Api.sourcelink.json

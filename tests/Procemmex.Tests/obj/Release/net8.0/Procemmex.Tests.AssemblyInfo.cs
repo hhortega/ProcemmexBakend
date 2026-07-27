@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Procemmex.Tests")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Release")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+43bd0c5d33775f53a6fca9621f38e016b4d5da88")]
 [assembly: System.Reflection.AssemblyProductAttribute("Procemmex.Tests")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Procemmex.Tests")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

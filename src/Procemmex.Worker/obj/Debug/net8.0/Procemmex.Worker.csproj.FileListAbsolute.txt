@@ -218,3 +218,4 @@ D:\Proyectos\Procemmex\src\Procemmex.Worker\obj\Debug\net8.0\refint\Procemmex.Wo
 D:\Proyectos\Procemmex\src\Procemmex.Worker\obj\Debug\net8.0\Procemmex.Worker.pdb
 D:\Proyectos\Procemmex\src\Procemmex.Worker\obj\Debug\net8.0\Procemmex.Worker.genruntimeconfig.cache
 D:\Proyectos\Procemmex\src\Procemmex.Worker\obj\Debug\net8.0\ref\Procemmex.Worker.dll
+D:\Proyectos\Procemmex\src\Procemmex.Worker\obj\Debug\net8.0\Procemmex.Worker.sourcelink.json

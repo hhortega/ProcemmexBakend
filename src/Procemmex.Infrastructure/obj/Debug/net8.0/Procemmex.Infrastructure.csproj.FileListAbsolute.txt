@@ -40,3 +40,4 @@ C:\Users\INFOPORTAL\AppData\Local\Temp\Procemmex-Swagger-Validation\Procemmex.In
 C:\Users\INFOPORTAL\AppData\Local\Temp\Procemmex-Swagger-Validation\Procemmex.Infrastructure.runtimeconfig.json
 C:\Users\INFOPORTAL\AppData\Local\Temp\Procemmex-Swagger-Validation\Procemmex.Infrastructure.dll
 C:\Users\INFOPORTAL\AppData\Local\Temp\Procemmex-Swagger-Validation\Procemmex.Infrastructure.pdb
+D:\Proyectos\Procemmex\src\Procemmex.Infrastructure\obj\Debug\net8.0\Procemmex.Infrastructure.sourcelink.json

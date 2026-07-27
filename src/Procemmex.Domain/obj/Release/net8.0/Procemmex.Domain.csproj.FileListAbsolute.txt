@@ -9,3 +9,4 @@ D:\Proyectos\Procemmex\src\Procemmex.Domain\obj\Release\net8.0\Procemmex.Domain.
 D:\Proyectos\Procemmex\src\Procemmex.Domain\obj\Release\net8.0\refint\Procemmex.Domain.dll
 D:\Proyectos\Procemmex\src\Procemmex.Domain\obj\Release\net8.0\Procemmex.Domain.pdb
 D:\Proyectos\Procemmex\src\Procemmex.Domain\obj\Release\net8.0\ref\Procemmex.Domain.dll
+D:\Proyectos\Procemmex\src\Procemmex.Domain\obj\Release\net8.0\Procemmex.Domain.sourcelink.json

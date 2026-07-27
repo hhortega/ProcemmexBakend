@@ -85,6 +85,7 @@ public sealed class KepwareOpcMonitoringService(IServiceScopeFactory scopes, ILo
         var order = db.ProductionOrders.First(x => x.Id == assignment.ProductionOrderId); if (order.Status == OrderStatus.Paused) { logger.LogInformation("Incremento OPC de {Count} pieza(s) ignorado en {Tag}: la orden {Order} está pausada. La línea base del contador fue actualizada.", delta, tag.Name, order.ErpOrderNumber); await db.SaveChangesAsync(); return; } if (order.Status is OrderStatus.Completed or OrderStatus.Closed or OrderStatus.Cancelled) { logger.LogWarning("Incremento OPC ignorado en {Tag}: la orden {Order} ya no admite producción.", tag.Name, order.ErpOrderNumber); await db.SaveChangesAsync(); return; } if (order.TraceabilityMode != TraceabilityMode.Quantity) { logger.LogWarning("Incremento OPC ignorado en {Tag}: la orden {Order} requiere contexto {Mode} que el contador no proporciona.", tag.Name, order.ErpOrderNumber, order.TraceabilityMode); await db.SaveChangesAsync(); return; }
         var piecesToRegister = delta;
         var cyclesPerPiece = 1;
+        var piecesPerCycle = 1;
         var pendingCycles = 0;
         if (assignment.ProductionOrderOperationId is Guid operationId)
         {
@@ -92,17 +93,18 @@ public sealed class KepwareOpcMonitoringService(IServiceScopeFactory scopes, ILo
             cyclesPerPiece = operation.RouteStepId is Guid routeStepId
                 ? Math.Max(1, db.PartRouteSteps.Where(x => x.Id == routeStepId).Select(x => x.CyclesPerPiece).FirstOrDefault())
                 : 1;
-            piecesToRegister = operation.RegisterOpcCycles(delta, cyclesPerPiece);
+            piecesPerCycle = operation.PiecesPerCycle;
+            piecesToRegister = operation.RegisterOpcCycles(delta, cyclesPerPiece, piecesPerCycle);
             pendingCycles = operation.PendingOpcCycles;
         }
         if (piecesToRegister == 0)
         {
             await db.SaveChangesAsync();
-            logger.LogInformation("Contador OPC {Tag}: {Cycles} ciclo(s) recibidos; {Pending}/{Required} acumulados para completar la siguiente pieza de {Order}.", tag.Name, delta, pendingCycles, cyclesPerPiece, order.ErpOrderNumber);
+            logger.LogInformation("Contador OPC {Tag}: {Cycles} ciclo(s) recibidos; {Pending}/{Required} acumulados para completar el siguiente lote de {Multiplier} pieza(s) de {Order}.", tag.Name, delta, pendingCycles, cyclesPerPiece, piecesPerCycle, order.ErpOrderNumber);
             return;
         }
         var production = provider.GetRequiredService<ProductionService>(); for (var piece = 0; piece < piecesToRegister; piece++) await production.RegisterGoodAsync(new QuantityRequest(assignment.ProductionOrderId, tag.MachineId, assignment.OperatorId, 1, occurredAt), default);
-        logger.LogInformation("Contador OPC {Tag}: {Cycles} ciclo(s) convertidos en {Pieces} pieza(s) para {Order}; remanente {Pending}/{Required}.", tag.Name, delta, piecesToRegister, order.ErpOrderNumber, pendingCycles, cyclesPerPiece);
+        logger.LogInformation("Contador OPC {Tag}: {Cycles} ciclo(s) convertidos en {Pieces} pieza(s) para {Order} con multiplicador x{Multiplier}; remanente {Pending}/{Required}.", tag.Name, delta, piecesToRegister, order.ErpOrderNumber, piecesPerCycle, pendingCycles, cyclesPerPiece);
     }
     private async Task ProcessRunningAsync(IServiceProvider provider, Machine machine, bool running)
     {

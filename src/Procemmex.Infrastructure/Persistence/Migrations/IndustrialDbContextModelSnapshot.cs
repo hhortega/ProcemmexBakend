@@ -937,6 +937,9 @@ namespace Procemmex.Infrastructure.Persistence.Migrations
                     b.Property<int>("PendingOpcCycles")
                         .HasColumnType("int");
 
+                    b.Property<int>("PiecesPerCycle")
+                        .HasColumnType("int");
+
                     b.Property<int>("PlannedQuantity")
                         .HasColumnType("int");
 
